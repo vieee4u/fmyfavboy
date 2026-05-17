@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For MBG 💘</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .floating {
+      position: fixed;
+      pointer-events: none;
+      animation: float 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) scale(0.8);
+        opacity: 0;
+      }
+      10% { opacity: 0.8; }
+      90% { opacity: 0.8; }
+      100% {
+        transform: translateY(-10vh) scale(1.2);
+        opacity: 0;
+      }
+    }
+
+    .photo-card {
+      transform: rotate(var(--rotate));
+      transition: 0.3s ease;
+    }
+
+    .photo-card:hover {
+      transform: rotate(0deg) scale(1.05);
+    }
+
+    .glow {
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 15px rgba(255, 255, 255, 0.3); }
+      to { box-shadow: 0 0 30px rgba(255, 100, 100, 0.5); }
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .glow-card {
+      transition: 0.3s ease;
+    }
+
+    .glow-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255, 105, 180, 0.6);
+    }
+  
+  </style>
+</head>
+<body class="bg-gradient-to-b from-pink-100 via-sky-100 to-slate-900 text-slate-800">
+
+  <script>
+    const emojis = ['💖', '✨', '🧸', '🌸', '❤️'];
+    for (let i = 0; i < 30; i++) {
+      const el = document.createElement('div');
+      el.className = 'floating';
+      el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.fontSize = (18 + Math.random() * 20) + 'px';
+      el.style.animationDuration = (4 + Math.random() * 5) + 's';
+      el.style.animationDelay = Math.random() * 5 + 's';
+      document.body.appendChild(el);
+    }
+  </script>
+
+  <section class="px-6 pt-20 pb-12 text-center">
+    <div class="max-w-4xl mx-auto bg-white/80 backdrop-blur-xl rounded-[2rem] shadow-2xl p-8 glow">
+      <p class="text-lg font-semibold">Dedicated to my favorite person 🧸💕</p>
+      <h1 class="text-6xl md:text-8xl font-black text-red-500 mt-2 mb-4">SYLUS 💘</h1>
+      <p class="text-lg md:text-2xl leading-relaxed">
+        kamu tu terlalu ganteng, terlalu manis, dan terlalu PERFECTTTT, deym.
+        <br>
+        tiap liat kamu, otak aku tu langsung: <b>"OMG, HE'S SO FINE."</b>
+        <br>
+        suki dayo. aishiteru yo. だいすきだよ 💖
+      </p>
+
+      <div class="mt-6 inline-block bg-white/70 px-6 py-3 rounded-full font-bold text-red-500 shadow">
+        ✨ my favorite red flag (but make it adorable) ✨
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 pb-14">
+    <h2 class="text-4xl font-black text-center mb-8 text-white">Sylus Photo Dump 📸</h2>
+    <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="photo-card bg-white p-3 rounded-3xl shadow-xl" style="--rotate: 2deg"><img src="imgg/pap1.webp" class="w-full h-64 object-cover rounded-2xl"></div>
+      <div class="photo-card bg-white p-3 rounded-3xl shadow-xl" style="--rotate: -2deg"><img src="imgg/pap2.jpg" class="w-full h-64 object-cover rounded-2xl"></div>
+      <div class="photo-card bg-white p-3 rounded-3xl shadow-xl" style="--rotate: 2deg"><img src="imgg/pap3.jpg" class="w-full h-64 object-cover rounded-2xl"></div>
+      <div class="photo-card bg-white p-3 rounded-3xl shadow-xl" style="--rotate: -2deg"><img src="imgg/pap4.jpg" class="w-full h-64 object-cover rounded-2xl"></div>
+      <div class="photo-card bg-white p-3 rounded-3xl shadow-xl" style="--rotate: 2deg"><img src="imgg/pap5.jpg" class="w-full h-64 object-cover rounded-2xl"></div>
+      <div class="photo-card bg-white p-3 rounded-3xl shadow-xl" style="--rotate: -2deg"><img src="imgg/pap6.jpg" class="w-full h-64 object-cover rounded-2xl"></div>
+    </div>
+  </section>
+
+  <section class="px-6 pb-14">
+    <div class="max-w-4xl mx-auto bg-white/80 backdrop-blur-xl rounded-[2rem] p-8 shadow-2xl text-center">
+      <h2 class="text-4xl font-black mb-6">Message for You 💌</h2>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4 text-left">
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.1s;">
+            certified cutie patootie 😌
+          </div>
+
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.2s;">
+            ikemen banget, hati aku langsung meleleh nieh 🫠
+          </div>
+        
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.3s;">
+            dangerously handsome. handle with care ⚠️
+          </div>
+
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.4s;">
+            main character energy, no one does it like you
+          </div>
+          
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.5s;">
+            kawaii level: 無限大 (mugendai / infinite) ✨
+          </div>
+
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.6s;">
+            10/10, would fall in love again 💘
+          </div>
+
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.7s;">
+            the reason i smile at my phone like an idiot 📱💕
+          </div>
+
+          <div class="fade-in glow-card bg-pink-100 p-4 rounded-2xl shadow" style="animation-delay: 0.8s;">
+            my comfort person, my safe place 🧸
+          </div>
+      </div>
+
+      <div class="my-10 flex items-center justify-center">
+        <div class="w-24 h-[2px] bg-pink-300 rounded-full"></div>
+        <div class="mx-3 text-pink-400">✦</div>
+        <div class="w-24 h-[2px] bg-pink-300 rounded-full"></div>
+      </div>
+
+      <p class="text-lg md:text-2xl leading-relaxed">
+
+        kita tu cocok bnget ga sii? 🥹💞
+        <br><br>
+        aku suka warna soft pink sama soft blue.
+        kamu suka hitam sama merah.            
+        yang satu sweet, yang satu cool.
+        yang satu gemes, yang satu bikin jantung aku nge dj, awhkk.
+        aduchh gx kuatttt.
+        <br><br>
+        pink aku + black kamu.
+        blue aku + red kamu.
+        = perfect match. literally us. ✨
+        <br><br>
+        kamu tu terlalu handsome.
+        sampe ak bingung mau nulis apa lagi selain:
+        <br>
+        <b>AAAAA SYLUS CAKEP BANGETTTT 😵‍💫💘</b>
+        <br><br>
+        zutto daisuki da yo. i choose you, every single time. 🫶
+      </p>
+    </div>
+  </section>
+
+  <section class="px-6 pb-14">
+    <div class="max-w-3xl mx-auto bg-white/80 backdrop-blur-xl rounded-[2rem] p-8 shadow-2xl text-center">
+      <h2 class="text-4xl font-black mb-6">Sylus Rizz Meter 😏</h2>
+      <div class="w-full h-8 bg-rose-100 rounded-full overflow-hidden">
+        <div class="h-full w-full bg-gradient-to-r from-pink-400 via-red-500 to-slate-900 text-white font-bold flex items-center justify-center animate-pulse">
+          9999% Too Fine
+        </div>
+      </div>
+      <p class="mt-4 text-lg">
+        Error: terlalu ganteng, terlalu manis, terlalu fine, duh MBG. 😌💖
+      </p>
+    </div>
+  </section>
+
+  <section class="px-6 pb-24">
+    <div class="max-w-4xl mx-auto bg-gradient-to-r from-pink-400 via-red-500 to-slate-900 text-white rounded-[2rem] p-10 shadow-2xl text-center">
+      <h2 class="text-5xl font-black mb-6">I LOVE MY PO0KIE 💞</h2>
+      <p class="text-lg md:text-2xl leading-relaxed">
+        walau kamu ga nyata, tapi perasaan aku ke kamu tuu real bngt tw gsii. 🥹💘
+        <br><br>
+
+        kata orang, cinta itu ga harus selalu bisa disentuh.
+        yg penting, bisa bikin hati hangat, bikin senyum,
+        dan bikin ak tiba-tiba bilang,
+        <b>"ya ampun, ni cowo ko gantengg bngt si jir??"</b> 😵‍💫💕
+        <br><br>
+
+        dasar semangka 🍉
+        merah di luar, hijau di dalam.
+        keliatannya cool, dark, dan intimidating,
+        tapi sebenernya manis bngett dan bikin hati aku tenang. 🖤❤️
+        <br><br>
+
+        sukaaa bngt sama smwa hal tentang kamu.
+        tatapan kamu itu kea, "oh no, here we go again."
+        tiap kali liat kamu, reaksi ak cuma satu:
+        "bro... that's my man." 😌💘
+        <br><br>
+
+        even if you're only pixels on my screen,
+        you'll always have a very real place in my heart 💻💖
+        <br><br>
+
+        zutto daisuki da yo, miloff 🌸
+        aishiteru yo 💞
+      </p>  
+
+    </div>
+  </section>
+
+</body>
+</html>
